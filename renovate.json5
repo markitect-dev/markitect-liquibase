@@ -70,20 +70,6 @@
   ],
   packageRules: [
     {
-      groupName: 'GitHub Actions dependencies',
-      matchManagers: [
-        'github-actions',
-      ],
-    },
-    {
-      groupName: 'dependencies',
-      matchManagers: [
-        'custom.regex',
-        'gradle',
-        'gradle-wrapper',
-      ],
-    },
-    {
       groupName: 'google-java-format dependencies',
       matchPackageNames: [
         'com.google.googlejavaformat:**',
